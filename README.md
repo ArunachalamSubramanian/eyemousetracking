@@ -40,34 +40,50 @@ Standard input peripherals pose significant barriers for users with motor disabi
 │  OS Cursor Move   │ ◀── │  Coordinate Smoothing │ ◀── ┌────────────────────────┐
 │  & Blink Clicks   │     │  & Screen Scaling     │     │  Gaze & Blink Analysis │
 └───────────────────┘     └───────────────────────┘     └────────────────────────┘
-🛠️ Tech Stack
-Language: Python
+```
 
-Computer Vision: OpenCV (opencv-python), NumPy
+---
 
-Landmark & Input Automation: MediaPipe / PyAutoGUI (adjust to match your requirements.txt)
+### 🛠️ Tech Stack
 
-🚀 Getting Started
-1. Clone the Repository
-Bash
+- **Language:** Python
+- **Computer Vision:** OpenCV (`opencv-python`), NumPy
+- **Landmark & Input Automation:** MediaPipe / PyAutoGUI *(adjust to match your `requirements.txt`)*
+
+---
+
+### 🚀 Getting Started
+
+#### 1. Clone the Repository
+```bash
 git clone [https://github.com/ArunachalamSubramanian/eyemousetracking.git](https://github.com/ArunachalamSubramanian/eyemousetracking.git)
 cd eyemousetracking
-2. Install Dependencies
-Bash
+```
+
+#### 2. Install Dependencies
+```bash
 pip install opencv-python numpy pyautogui mediapipe
-3. Run the Application
-Bash
+```
+
+#### 3. Run the Application
+```bash
 python main.py
-Tip: Ensure balanced front lighting and position your face roughly 45–60 cm from the webcam for stable landmark detection. Press q or Esc to exit the tracking window.
+```
+> **Tip:** Ensure balanced front lighting and position your face roughly 45–60 cm from the webcam for stable landmark detection. Press `q` or `Esc` to exit the tracking window.
 
-🔮 Roadmap
-[ ] Interactive 5-point screen calibration wizard for multi-monitor setups
+---
 
-[ ] Dwell-time selection mode as an alternative to blink clicking
+### 🔮 Roadmap
 
-[ ] Vertical/horizontal scroll gestures triggered by sustained upper/lower gaze
+- [ ] Interactive 5-point screen calibration wizard for multi-monitor setups
+- [ ] Dwell-time selection mode as an alternative to blink clicking
+- [ ] Vertical/horizontal scroll gestures triggered by sustained upper/lower gaze
 
-👨‍💻 Author
-Arunachalam Subramanian
+---
 
-B.E. Computer Science and Engineering (AI & ML) — Jerusalem College of Engineering, Chennai
+### 👨‍💻 Author
+
+**Arunachalam Subramanian**  
+B.E. Computer Science and Engineering (AI & ML) — Jerusalem College of Engineering, Chennai  
+[![GitHub](https://img.shields.io/badge/GitHub-ArunachalamSubramanian-181717?style=flat-square&logo=github)](https://github.com/ArunachalamSubramanian)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ArunachalamSubramanian-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/ArunachalamSubramanian)
