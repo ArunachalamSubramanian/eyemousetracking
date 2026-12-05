@@ -40,3 +40,34 @@ Standard input peripherals pose significant barriers for users with motor disabi
 │  OS Cursor Move   │ ◀── │  Coordinate Smoothing │ ◀── ┌────────────────────────┐
 │  & Blink Clicks   │     │  & Screen Scaling     │     │  Gaze & Blink Analysis │
 └───────────────────┘     └───────────────────────┘     └────────────────────────┘
+🛠️ Tech Stack
+Language: Python
+
+Computer Vision: OpenCV (opencv-python), NumPy
+
+Landmark & Input Automation: MediaPipe / PyAutoGUI (adjust to match your requirements.txt)
+
+🚀 Getting Started
+1. Clone the Repository
+Bash
+git clone [https://github.com/ArunachalamSubramanian/eyemousetracking.git](https://github.com/ArunachalamSubramanian/eyemousetracking.git)
+cd eyemousetracking
+2. Install Dependencies
+Bash
+pip install opencv-python numpy pyautogui mediapipe
+3. Run the Application
+Bash
+python main.py
+Tip: Ensure balanced front lighting and position your face roughly 45–60 cm from the webcam for stable landmark detection. Press q or Esc to exit the tracking window.
+
+🔮 Roadmap
+[ ] Interactive 5-point screen calibration wizard for multi-monitor setups
+
+[ ] Dwell-time selection mode as an alternative to blink clicking
+
+[ ] Vertical/horizontal scroll gestures triggered by sustained upper/lower gaze
+
+👨‍💻 Author
+Arunachalam Subramanian
+
+B.E. Computer Science and Engineering (AI & ML) — Jerusalem College of Engineering, Chennai
